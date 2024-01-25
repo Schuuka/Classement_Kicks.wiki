@@ -33,4 +33,4 @@ Le développement se fera de manière itérative, en lançant des versions testa
 ## Ajout futur
 - Ajout de nouveau utilisateur directement via discord.
 - Séparer le ELO 1v1 et 2v2
-- Ajout de bouton retour ou quitter.
+- Ajout de système de pts en fonction du scores(11-0, bonus de perf).
